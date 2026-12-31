@@ -1,0 +1,1 @@
+Upload your game file here and name it exactly index.html. Required final path: android-webview/app/src/main/assets/index.html. The Android build workflow intentionally stops if this file is missing.
